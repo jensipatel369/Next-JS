@@ -1,5 +1,9 @@
 import Link from "next/link";
 
+export const metadata = {
+    title: 'Blog',
+}
+
 export default async function blog() {
     return (
         <>
